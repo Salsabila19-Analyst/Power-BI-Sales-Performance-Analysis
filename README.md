@@ -13,6 +13,12 @@ This project analyzes sales performance using Microsoft Power BI. It transforms 
 * Compare salesperson performance.
 * Monitor profit against targets.
 
+<img width="1188" height="678" alt="image" src="https://github.com/user-attachments/assets/56cb5241-b62d-4dda-b97c-479bef7c29c6" />
+
+- Total Sales: 43.03M
+- Total Profit: 7.44M
+- Total Quantity: 3.49K
+
 **Tools & Technologies**
 
 * Microsoft Power BI
